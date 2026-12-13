@@ -1,5 +1,7 @@
 ## Contributing
 
+## Note: the Developer Guide is not part of the Google Summer of Code (GSoC) this year
+
 The Developer Guide has been updated for the modern security landscape,
 concentrating less on covering everything in one document and more on introducing a subject/project
 and then suggesting where more in-depth information can be found.

@@ -7,6 +7,8 @@
 
 ## OWASP Foundation Developer Guide
 
+## Note: the Developer Guide is not part of the Google Summer of Code (GSoC) this year
+
 The Developer Guide is one of the original documents from OWASP and so has a long history.
 The original DevGuide repository has many of the [previous versions][versions]
 going back to the [very first version 1.0][original] release from 2002.
